@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.cheatclip.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPacketListenerMixin",
+    "LivingEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
