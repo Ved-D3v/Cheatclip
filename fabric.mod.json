@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "cheatclip",
+	"version": "${version}",
+	"name": "CheatClip",
+	"description": "Client-side combat watchdog. Flags statistically suspicious PvP behaviour (reach, killaura, tbot, autototem, auto mace/stunslam swaps...) and automatically saves the last 30 seconds as a clip using only the mod's own built-in recorder.",
+	"authors": [
+		"Ifyouneedme_"
+	],
+	"license": "MIT",
+	"icon": "assets/cheatclip/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.cheatclip.CheatClipMod"
+		]
+	},
+	"mixins": [
+		"cheatclip.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
